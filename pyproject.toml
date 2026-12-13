@@ -273,5 +273,5 @@ constraint-dependencies = [
 [dependency-groups]
 dev = [
     "playwright>=1.60.0",
-    "pytest-playwright>=0.8.0",
+    "pytest-playwright>=0.10.0",
 ]
